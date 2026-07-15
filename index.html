@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>浪客的窝 - 导航</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+}
+body{
+    min-height:100vh;
+    background: linear-gradient(145deg, #12141c, #1c202b);
+    padding:40px 18px;
+    color:#fff;
+}
+.wrapper{
+    max-width:540px;
+    margin:0 auto;
+}
+/* 头像区域 */
+.avatar-box{
+    text-align:center;
+    margin-bottom:32px;
+    position:relative;
+}
+.music-icon{
+    position:absolute;
+    left:calc(50% - 70px);
+    top:60px;
+    width:56px;
+    height:56px;
+    background:rgba(160,140,200,0.15);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#b8a8d0;
+    font-size:24px;
+}
+.avatar-circle{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:3px solid #28a860;
+    overflow:hidden;
+    margin:0 auto;
+    box-shadow:0 0 25px rgba(40,168,96,0.25);
+}
+.avatar-circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+/* 标题文字 */
+.main-title{
+    font-size:46px;
+    font-weight:500;
+    text-align:center;
+    margin:16px 0 10px;
+    color:#eef0f8;
+}
+.star{
+    color:#e6b860;
+}
+.sub-desc{
+    text-align:center;
+    font-size:18px;
+    color:#a9aebb;
+    margin-bottom:26px;
+}
+/* 商户+导航标签 */
+.tag-row{
+    display:flex;
+    gap:14px;
+    justify-content:center;
+    margin-bottom:30px;
+}
+.tag-item{
+    padding:8px 18px;
+    border-radius:999px;
+    background:rgba(255,255,255,0.08);
+    font-size:16px;
+}
+.tag-merchant{
+    color:#f2bc80;
+}
+.tag-nav{
+    color:#c8a8e8;
+}
+/* 云连接状态栏 玻璃卡片 */
+.status-card{
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(8px);
+    border-radius:16px;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border:1px solid rgba(255,255,255,0.1);
+    margin-bottom:24px;
+}
+.status-left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.cloud-icon{
+    width:46px;
+    height:46px;
+    border-radius:12px;
+    background:rgba(40,168,96,0.18);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#42c976;
+    font-size:22px;
+}
+.status-text h4{
+    font-size:18px;
+    font-weight:500;
+}
+.status-text p{
+    color:#76d196;
+    font-size:15px;
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+.status-text p::before{
+    content:"";
+    width:8px;
+    height:8px;
+    background:#42c976;
+    border-radius:50%;
+}
+.status-right{
+    text-align:right;
+}
+.status-right .num{
+    font-size:22px;
+    color:#42c976;
+    font-weight:500;
+}
+.status-right .tip{
+    font-size:14px;
+    color:#a0a6b3;
+}
+/* 双按钮网格卡片 */
+.btn-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+a.btn-link{
+    text-decoration: none;
+    color: #fff;
+    display:block;
+}
+.btn-card{
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(8px);
+    border-radius:20px;
+    padding:30px 22px;
+    border:1px solid rgba(255,255,255,0.1);
+}
+.btn-icon{
+    width:56px;
+    height:56px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    margin-bottom:20px;
+}
+.icon-group{
+    background:rgba(240,170,100,0.16);
+    color:#f2aa70;
+}
+.icon-shop{
+    background:rgba(190,150,240,0.16);
+    color:#c2a2f0;
+}
+.btn-card h3{
+    font-size:26px;
+    font-weight:500;
+    margin-bottom:8px;
+}
+.btn-card p{
+    color:#a0a6b3;
+    font-size:15px;
+}
+/* 适配手机小屏幕 */
+@media (max-width:420px){
+    .main-title{
+        font-size:36px;
+    }
+    .btn-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+    <!-- 头像+音乐图标 -->
+    <div class="avatar-box">
+        <div class="music-icon">♪</div>
+        <div class="avatar-circle">
+            <img src="https://bee-reg-ab.imagency.cn/p/7a966c69bbc5563e3fb5282f3faa33d7.jpg" alt="头像">
+        </div>
+    </div>
+
+    <!-- 标题 -->
+    <h1 class="main-title">浪客的窝 <span class="star">★</span></h1>
+    <p class="sub-desc">“欢迎访问浪客的窝的个人导航”</p>
+
+    <!-- 商户导航标签 -->
+    <div class="tag-row">
+        <div class="tag-item">商户：<span class="tag-merchant">浪客的窝</span></div>
+        <div class="tag-item">导航 <span class="tag-nav">N0Q9</span></div>
+    </div>
+
+    <!-- 在线状态卡片 -->
+    <div class="status-card">
+        <div class="status-left">
+            <div class="cloud-icon">☁</div>
+            <div class="status-text">
+                <h4>浪客的窝</h4>
+                <p>已连接</p>
+            </div>
+        </div>
+        <div class="status-right">
+            <div class="num">2 个入口</div>
+            <div class="tip">导航在线</div>
+        </div>
+    </div>
+
+    <!-- 两个功能按钮卡片 -->
+    <div class="btn-grid">
+        <!-- 联系客服 QQ加好友链接 -->
+        <a href="https://qm.qq.com/q/xHEhBl3X68" target="_blank" class="btn-link">
+            <div class="btn-card">
+                <div class="btn-icon icon-group">👥</div>
+                <h3>联系客服</h3>
+                <p>3401989179</p>
+            </div>
+        </a>
+        <!-- 商品购买商城链接 -->
+        <a href="https://mall.682fk.cn/shop/lkswkw" target="_blank" class="btn-link">
+            <div class="btn-card">
+                <div class="btn-icon icon-shop">↗</div>
+                <h3>商品购买</h3>
+                <p>点击进入相关页面</p>
+            </div>
+        </a>
+    </div>
+</div>
+</body>
+</html>
